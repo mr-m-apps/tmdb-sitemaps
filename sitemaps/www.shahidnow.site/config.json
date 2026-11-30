@@ -1,7 +1,7 @@
 {
   "domain": "www.shahidnow.site",
   "baseUrl": "https://www.shahidnow.site",
-  "generatedAt": "2026-11-23T19:45:12.981Z",
+  "generatedAt": "2026-11-30T20:44:21.364Z",
   "sitemaps": {
     "static": [
       "sitemap-static.xml"
@@ -134,7 +134,8 @@
       "movie/sitemap-movie-125.xml",
       "movie/sitemap-movie-126.xml",
       "movie/sitemap-movie-127.xml",
-      "movie/sitemap-movie-128.xml"
+      "movie/sitemap-movie-128.xml",
+      "movie/sitemap-movie-129.xml"
     ],
     "tv": [
       "tv/sitemap-tv-1.xml",
@@ -670,7 +671,8 @@
       "person/sitemap-person-505.xml",
       "person/sitemap-person-506.xml",
       "person/sitemap-person-507.xml",
-      "person/sitemap-person-508.xml"
+      "person/sitemap-person-508.xml",
+      "person/sitemap-person-509.xml"
     ]
   }
 }
